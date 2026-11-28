@@ -1,7 +1,3 @@
-/* ============================================================
-   HALAMAN DETAIL PROJECT (dipakai project-*.html)
-   Dimuat setelah style.css, memakai variabel warna dan class .glass yang sama
-   ============================================================ */
 html { scroll-snap-type: none; scroll-padding-top: 0; }
 .header-section { position: sticky; top: 0; z-index: 100; }
 
